@@ -6,7 +6,7 @@ Simple static page that draws a straight line between two coordinates using Leaf
 
 - `index.html` — The map page. Open it and pass URL query parameters:
   ```
-  ?lat1=41.2616&lon1=-76.969653&lat2=34.016416&lon2=-84.165564
+  ?lat1=40.2616&lon1=-76.969653&lat2=33.016416&lon2=-84.165564
   ```
 
 ## Deploy to GitHub Pages
@@ -21,5 +21,5 @@ Simple static page that draws a straight line between two coordinates using Leaf
 
 Call it like:
 ```
-https://<your-username>.github.io/<repo-name>/?lat1=41.2616&lon1=-76.969653&lat2=34.016416&lon2=-84.165564
+https://<your-username>.github.io/<repo-name>/?lat1=40.2616&lon1=-76.969653&lat2=33.016416&lon2=-84.165564
 ```
