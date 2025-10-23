@@ -1,4 +1,4 @@
-# map-line
+# polyline
 
 Simple static page that draws a straight line between two coordinates using Leaflet + OpenStreetMap.
 
